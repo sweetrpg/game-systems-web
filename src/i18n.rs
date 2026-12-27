@@ -78,6 +78,9 @@ impl Tr {
     pub fn menu_log_out(&self) -> String {
         self.s("menu.log_out")
     }
+    pub fn menu_account_menu(&self) -> String {
+        self.s("menu.account_menu")
+    }
     pub fn menu_switch_app(&self) -> String {
         self.s("menu.switch_app")
     }
@@ -246,6 +249,11 @@ mod tests {
     fn missing_everything_falls_back_to_english() {
         let tr = Tr::resolve(&CookieJar::new(), None);
         assert_eq!(tr.locale, DEFAULT_LOCALE);
+    }
+
+    #[test]
+    fn english_translator_resolves_account_menu_label() {
+        assert_eq!(Tr::english().menu_account_menu(), "Account menu");
     }
 
     #[test]

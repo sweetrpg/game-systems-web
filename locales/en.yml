@@ -11,6 +11,7 @@ menu:
   log_in: Log in
   log_out: Log out
   switch_app: Switch app
+  account_menu: Account menu
   profile: Profile
   administration: Administration
   feedback: Feedback...
