@@ -1,4 +1,15 @@
 
+## 0.7.1 - 2026-12-27
+
+### Documentation
+- Add the feature work checkpoint pointer
+
+
+### Fixed
+- Add accessible name to avatar menu button
+
+
+
 ## 0.7.0 - 2026-11-04
 
 ### Added
