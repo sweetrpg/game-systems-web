@@ -2,6 +2,11 @@
 
 Thanks for considering a contribution to `game-systems-web`.
 
+The [SweetRPG contribution policy](https://github.com/sweetrpg/.github/blob/master/CONTRIBUTING.md)
+applies to this repo. Read it first: it covers signing, commit messages, AI-assisted work, review,
+and credit. **All commits must be signed**, with a signature GitHub shows as Verified; we can't
+merge a PR without that. This file covers what is specific to `game-systems-web`.
+
 ## Branching
 
 This repo follows the sweetrpg platform's git-flow convention:
@@ -20,14 +25,6 @@ git push -u origin feature/my-change
 # open a PR: feature/my-change -> develop
 ```
 
-## Commit messages
-
-Use [Conventional Commits](https://www.conventionalcommits.org/):
-
-```
-<type>(<scope>): <description>
-```
-
 ## Running checks locally
 
 ```bash
@@ -40,8 +37,3 @@ cargo run
 `cargo run` serves on `:8080`. Set `SHARED_URL` to a reachable `shared-web` instance
 (e.g. `https://dev.sweetrpg.com/shared`) to see the real logo/branding rendered locally instead
 of broken image references.
-
-## Pull requests
-
-CI runs automatically on PRs targeting `develop`. Once checks pass, it can be merged (auto-merge
-is enabled once required checks pass).
